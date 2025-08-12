@@ -7,6 +7,7 @@ public class Main {
 //        System.out.println(calcularMedia(2.8,3.4,2));
 //        linha();
         System.out.println(ehPalindromo("banana"));
+        System.out.println(ehPalindromo("radar"));
     }
 
 //    1
@@ -52,8 +53,8 @@ public class Main {
     public static boolean ehPalindromo (String palavra){
         String palindromo = "";
 
-        for (int i = 0; i < palavra.length(); i++) {
-
+        for (int i = palavra.length()-1; i != -1; i--) {
+            palindromo += palavra.charAt(i);
         }
 
         if (palavra.equals(palindromo)) {
